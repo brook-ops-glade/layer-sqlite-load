@@ -1,0 +1,1 @@
+Loads Docker layer CSV exports into SQLite using a TOML config file, prints key=value import stats, and enforces strict exit codes on errors.
